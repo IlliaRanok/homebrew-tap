@@ -1,30 +1,36 @@
 # Ranok Homebrew Tap
 
-Official Homebrew Tap for Media Downloader by Ranok.
+Homebrew tap for macOS apps by IlliaRanok.
 
-## Installation
+## Available Casks
 
-Add this tap and install Media Downloader:
+### Wisp
+
+Small RAM-only plain-text scratchpad for macOS.
 
 ```bash
-brew install illiaranok/tap/media-downloader
+brew install --cask illiaranok/tap/wisp
 ```
 
-Or tap first and then install:
+### Media Downloader
+
+Video and audio downloader for macOS.
+
+```bash
+brew install --cask illiaranok/tap/media-downloader
+```
+
+## Tap once, then install
 
 ```bash
 brew tap illiaranok/tap
+brew install --cask wisp
 brew install --cask media-downloader
 ```
 
-## Update
+## Update & Uninstall
 
 ```bash
-brew upgrade media-downloader
-```
-
-## Uninstall
-
-```bash
-brew uninstall --cask media-downloader
+brew upgrade --cask wisp
+brew uninstall --cask wisp
 ```
